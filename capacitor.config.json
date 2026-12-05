@@ -1,0 +1,15 @@
+{
+  "appId": "dev.wolfe.embermoon",
+  "appName": "Ember Moon",
+  "webDir": "www",
+  "server": {
+    "url": "https://wolves-vs-dragons.wolfebrogan.workers.dev/?src=app",
+    "cleartext": false,
+    "errorPath": "offline.html"
+  },
+  "backgroundColor": "#0c0a14",
+  "android": {
+    "backgroundColor": "#0c0a14",
+    "allowMixedContent": false
+  }
+}

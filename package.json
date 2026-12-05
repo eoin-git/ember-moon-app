@@ -1,0 +1,17 @@
+{
+  "name": "ember-moon-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android shell for Ember Moon: loads the live game, so every push updates the app with no reinstall.",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/core": "^9.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.1.0"
+  }
+}
