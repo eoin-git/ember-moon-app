@@ -11,5 +11,11 @@
   "android": {
     "backgroundColor": "#0c0a14",
     "allowMixedContent": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "DARK"
+    }
   }
 }
